@@ -6,6 +6,3 @@ TheRealGeoDash2019<br>
 <p float="center"> 
  <img src="https://github-readme-stats.vercel.app/api?username=TheRealGeoDash2019&show_icons=true&theme=dark" height="200"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheRealGeoDash2019&layout=compact&theme=dark" height="200">
 </p>
-==========
-
-<a href="../../tree/other/OTHER.md">Links</a>
